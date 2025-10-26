@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en" class="h-100" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cooper Joyce — Portfolio</title>
+  <meta name="description" content="Game design, UX and art portfolio of Cooper Joyce." />
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="custom.css" rel="stylesheet">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+  <!-- Header -->
+  <header class="navbar navbar-expand-lg navbar-dark fixed-top bg-veil">
+    <div class="container">
+      <a class="navbar-brand fw-semibold" href="#home">Cooper Joyce</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <nav id="nav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#work">Work</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="flex-shrink-0">
+
+    <!-- Hero -->
+    <section id="home" class="hero text-center">
+      <div class="container">
+        <h1 class="display-hero fw-bold mb-3">WELCOME!</h1>
+        <p class="h4 fw-semibold mb-3">Game Designer • Designer • Artist</p>
+        <p class="lead mb-4">
+          I build playful systems, push them until they break, then polish what’s left — equal parts designer, tester, and chaos enjoyer.
+        </p>
+        <a href="#work" class="btn btn-primary btn-lg me-2">See my work</a>
+        <a href="#about" class="btn btn-outline-light btn-lg">About me</a>
+      </div>
+      <button class="scroll-down btn btn-link p-0" aria-label="Scroll to work">
+        <i class="bi bi-chevron-double-down" aria-hidden="true"></i>
+      </button>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section about-wrap">
+      <div class="about-parallax" aria-hidden="true"></div>
+      <div class="container about-content">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5">
+            <img class="img-fluid rounded-4 shadow"
+                 src="media/pfp.webp"
+                 alt="Portrait of Cooper"
+                 loading="lazy" decoding="async">
+          </div>
+          <div class="col-lg-7">
+            <h2 class="mb-3">About Me</h2>
+            <p class="lead">
+              I’m Cooper Joyce — a Bachelor of Design student at ECU, currently employed by Facepunch Studios.
+              I design elegant systems and solve interaction problems across gameplay and UX.
+            </p>
+            <p>
+              I work primarily in Unity and Blender, iterating quickly toward readable experiences.
+              This portfolio highlights mechanics, interaction clarity, and player experience.
+            </p>
+            <div class="d-flex flex-wrap gap-2 mt-3">
+              <span class="badge bg-mid">Unity</span>
+              <span class="badge bg-mid">C#</span>
+              <span class="badge bg-mid">Web design</span>
+              <span class="badge bg-mid">Blender</span>
+              <span class="badge bg-mid">Photoshop</span>
+              <span class="badge bg-mid">Premiere</span>
+              <span class="badge bg-mid">Illustrator</span>
+              <span class="badge bg-mid">Playtesting</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work -->
+    <section id="work" class="section section-alt">
+      <div class="container">
+        <h2 class="mb-5 text-center">Work</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <button class="cardx work-tab p-4 text-center w-100" data-target="#panel-game" aria-expanded="false">
+              <img class="thumb rounded mb-3"
+                   src="media/rust.jpg"
+                   alt="Games overview tile"
+                   loading="lazy" decoding="async">
+              <h4>Games</h4>
+              <p class="m-0">Prototypes &amp; mechanic explorations</p>
+            </button>
+          </div>
+          <div class="col-md-4">
+            <button class="cardx work-tab p-4 text-center w-100" data-target="#panel-design" aria-expanded="false">
+              <img class="thumb rounded mb-3"
+                   src="media/design.jpg"
+                   alt="Design overview tile"
+                   loading="lazy" decoding="async">
+              <h4>Design</h4>
+              <p class="m-0">Systems &amp; UX solutions</p>
+            </button>
+          </div>
+          <div class="col-md-4">
+            <button class="cardx work-tab p-4 text-center w-100" data-target="#panel-animation" aria-expanded="false">
+              <img class="thumb rounded mb-3"
+                   src="media/animation.jpg"
+                   alt="Art and animation tile"
+                   loading="lazy" decoding="async">
+              <h4>Art &amp; Animation</h4>
+              <p class="m-0">Surface, motion &amp; readability</p>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Accordion -->
+    <section id="work-details" class="section">
+      <div class="container">
+        <div class="accordion accordion-dark" id="workAccordion">
+
+          <!-- GAME PANEL -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#panel-game" aria-controls="panel-game">
+                <i class="bi bi-controller me-2" aria-hidden="true"></i> Game Projects
+              </button>
+            </h2>
+            <div id="panel-game" class="accordion-collapse collapse" data-bs-parent="#workAccordion">
+              <div class="accordion-body">
+
+                <div class="work-split">
+                  <div class="work-text">
+                    <p>
+                      I like digging deeper than the obvious problem. When something feels unbalanced, I enjoy finding the
+                      <em>root cause</em> and shaping a solution that covers fairness, long-term system health, and prevents
+                      player exploits — not just patching symptoms. Rust has been evolving for a decade, and older mechanics
+                      don’t always mesh with new ones. I focus on compromise and bridging systems where needed.
+                    </p>
+                    <p>
+                      As a designer, I believe decisions should improve the <strong>player experience</strong> first — metrics
+                      matter, but not at the cost of readability, risk, and satisfying flow.
+                    </p>
+                    <div class="work-note">
+                      <strong>Example:</strong> We had a vehicle that enabled near risk-free play by cheesing other systems.
+                      Instead of gutting it, I pushed to keep it strong while closing the exploit path — preserving power,
+                      restoring risk.
+                    </div>
+                  </div>
+
+                  <div class="work-media">
+                    <div class="grid">
+                      <img src="media/game2.jpg" alt="rust" loading="lazy" decoding="async">
+                      <img src="media/game1.jpg" alt="car-drift-test" loading="lazy" decoding="async">
+                      <div class="video-wrap">
+                        <video controls preload="metadata" poster="media/game4_1.jpg">
+                          <source src="media/game4_1.jpg" alt="sbox" loading="lazy" decoding="async">
+                          <source src="media/game4.mp4" type="video/mp4">
+                          Sorry, your browser doesn’t support embedded video.
+                        </video>
+                      </div>
+                      <img src="media/filler.jpg" alt="filler" loading="lazy" decoding="async">
+                    </div>
+                  </div>
+                </div>
+                <div class="gallery-toggle-wrap">
+                  <button class="btn-more" data-gallery-toggle="#gallery-game" aria-expanded="false" aria-controls="gallery-game" aria-label="Toggle game gallery">
+                    <i class="bi bi-chevron-down" aria-hidden="true"></i>
+                  </button>
+                </div>
+
+                <!-- GALLERY -->
+                <div id="gallery-game" class="gallery d-none" aria-hidden="true">
+                  <div class="grid mt-3">
+                    <img src="media/filler.jpg" alt="filler" loading="lazy" decoding="async">
+                    <img src="media/filler.jpg" alt="filler" loading="lazy" decoding="async">
+                    <img src="media/filler.jpg" alt="filler" loading="lazy" decoding="async">
+                    <img src="media/filler.jpg" alt="filler" loading="lazy" decoding="async">
+                    <img src="media/filler.jpg" alt="filler" loading="lazy" decoding="async">
+                    <img src="media/filler.jpg" alt="filler" loading="lazy" decoding="async">
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <!-- DESIGN PANEL -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#panel-design" aria-controls="panel-design">
+                <i class="bi bi-layout-text-window-reverse me-2" aria-hidden="true"></i> Design
+              </button>
+            </h2>
+            <div id="panel-design" class="accordion-collapse collapse" data-bs-parent="#workAccordion">
+              <div class="accordion-body">
+
+                <div class="work-split">
+                  <div class="work-text">
+                    <p>
+                      I love UX because it forces me to think through every step: What’s the real problem? What will the
+                      solution break? How do we refine until it feels right? UX should be universally readable — intuitive
+                      to pick up, satisfying to master, never confusing to use.
+                    </p>
+                    <ul class="ps-4">
+                      <li><strong>Start with clarity:</strong> Remove complexity that doesn’t serve understanding or usability.</li>
+                      <li><strong>Design for real needs:</strong> Identify the true friction point before proposing a solution.</li>
+                      <li><strong>Purpose over decoration:</strong> Aesthetic choices must reinforce function, hierarchy, and meaning.</li>
+                    </ul>
+                  </div>
+
+                  <div class="work-media">
+                    <div class="grid">
+                      <img src="media/design1.jpg" alt="building" loading="lazy" decoding="async">
+                      <img src="media/design2.jpg" alt="wayfinding" loading="lazy" decoding="async">
+                      <img src="media/design3.jpg" alt="chairs" loading="lazy" decoding="async">
+                      <img src="media/filler.jpg" alt="filler" loading="lazy" decoding="async">
+                    </div>
+                  </div>
+                </div>
+
+                <div class="gallery-toggle-wrap">
+                  <button class="btn-more" data-gallery-toggle="#gallery-design" aria-expanded="false" aria-controls="gallery-design" aria-label="Toggle design gallery">
+                    <i class="bi bi-chevron-down" aria-hidden="true"></i>
+                  </button>
+                </div>
+
+                <div id="gallery-design" class="gallery d-none" aria-hidden="true">
+                  <div class="grid mt-3">
+                    <img src="media/filler.jpg" alt="filler" loading="lazy" decoding="async">
+                    <img src="media/filler.jpg" alt="filler" loading="lazy" decoding="async">
+                    <img src="media/filler.jpg" alt="filler" loading="lazy" decoding="async">
+                    <img src="media/filler.jpg" alt="filler" loading="lazy" decoding="async">
+                    <img src="media/filler.jpg" alt="filler" loading="lazy" decoding="async">
+                    <img src="media/filler.jpg" alt="filler" loading="lazy" decoding="async">
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <!-- ART & ANIMATION PANEL -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#panel-animation" aria-controls="panel-animation">
+                <i class="bi bi-magic me-2" aria-hidden="true"></i> Art &amp; Animation
+              </button>
+            </h2>
+            <div id="panel-animation" class="accordion-collapse collapse" data-bs-parent="#workAccordion">
+              <div class="accordion-body">
+
+                <div class="work-split">
+                  <div class="work-text">
+                    <p>
+                      I enjoy concepting, environment work, modelling, and animation. I’m most at home with hard-surface
+                      modelling — vehicles, props, structures — and I like carrying assets through the Blender → engine
+                      pipeline cleanly.
+                    </p>
+                    <p>
+                      I prefer hand-crafted texture work because it adds character and control, and I’m comfortable animating
+                      gameplay, environmental motion, and UI transitions. I like proving that I can do it — and do it well.
+                    </p>
+                  </div>
+
+                  <div class="work-media">
+                    <div class="grid">
+                      <img src="media/animation3.jpg" alt="render" loading="lazy" decoding="async">
+                      <img src="media/animation1.jpg" alt="robot" loading="lazy" decoding="async">
+                      <div class="video-wrap">
+                        <video controls preload="metadata" poster="media/animation2_1.jpg">
+                          <source src="media/animation2_1.jpg" type="video/webm">
+                          <source src="media/animation2.mp4" type="video/mp4">
+                          Sorry, your browser doesn’t support embedded video.
+                        </video>
+                      </div>
+                      <img src="media/filler.jpg" alt="filler" loading="lazy" decoding="async">
+                    </div>
+                  </div>
+                </div>
+
+                <div class="gallery-toggle-wrap">
+                  <button class="btn-more" data-gallery-toggle="#gallery-animation" aria-expanded="false" aria-controls="gallery-animation" aria-label="Toggle art &amp; animation gallery">
+                    <i class="bi bi-chevron-down" aria-hidden="true"></i>
+                  </button>
+                </div>
+
+                <div id="gallery-animation" class="gallery d-none" aria-hidden="true">
+                  <div class="grid mt-3">
+                    <img src="media/filler.jpg" alt="filler" loading="lazy" decoding="async">
+                    <img src="media/filler.jpg" alt="filler" loading="lazy" decoding="async">
+                    <img src="media/filler.jpg" alt="filler" loading="lazy" decoding="async">
+                    <img src="media/filler.jpg" alt="filler" loading="lazy" decoding="async">
+                    <img src="media/filler.jpg" alt="filler" loading="lazy" decoding="async">
+                    <img src="media/filler.jpg" alt="filler" loading="lazy" decoding="async">
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container text-center">
+        <h2>Contact</h2>
+        <p class="mb-4">Currently focusing on studies &amp; development at Facepunch</p>
+        <a class="btn btn-primary btn-lg" href="mailto:cooperjoyce736@gmail.com">
+          <i class="bi bi-envelope me-2" aria-hidden="true"></i>Email me
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="mt-auto py-4">
+    <div class="container d-flex justify-content-between align-items-center">
+      <p class="m-0 small">© <span id="year"></span> Cooper Joyce</p>
+      <a href="#home" class="btn btn-link text-light p-0" aria-label="Back to top">
+        <i class="bi bi-arrow-up-circle fs-5" aria-hidden="true"></i>
+      </a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="main.json"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
